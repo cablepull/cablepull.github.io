@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="tempora: a forensic timeline library. Four fictional cases with uncertain clocks, evidence gaps, competing hypotheses and cited narratives, in 2D and 3D.">
+  <link rel="canonical" href="https://cablepull.github.io/projects/tempora/">
+  <meta property="og:site_name" content="cablepull">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cablepull.github.io/projects/tempora/">
+  <meta property="og:title" content="tempora · forensic timelines · cablepull">
+  <meta property="og:description" content="A forensic timeline library. Four fictional cases with uncertain clocks, evidence gaps, competing hypotheses and cited narratives.">
+  <meta property="og:image" content="https://cablepull.github.io/images/projects/tempora.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>tempora · forensic timelines · cablepull</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0e1116; color: #d6dde8; font: 13px ui-sans-serif, system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; }
+    header { display: flex; gap: 8px 12px; align-items: center; padding: 8px 12px; background: #0b0e13; border-bottom: 1px solid #1e2530; flex-wrap: wrap; }
+    header a { color: #9aa6b8; text-decoration: none; }
+    header a:hover { color: #fff; }
+    header b { font-size: 14px; letter-spacing: .02em; }
+    header select { background: #151a22; color: #d6dde8; border: 1px solid #2a3342; border-radius: 5px; padding: 4px 8px; font: inherit; max-width: 100%; }
+    header .note { color: #7c8798; }
+    header .right { margin-left: auto; }
+    #app { flex: 1; min-height: 0; }
+    #err { padding: 24px; color: #f0524f; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">← Projects</a>
+    <b>tempora</b>
+    <select id="scenario" aria-label="Scenario"></select>
+    <select id="scale" aria-label="Background volume">
+      <option value="1">volume ×1</option><option value="4">volume ×4</option><option value="10">volume ×10</option>
+    </select>
+    <span class="note" id="note">Fictional scenarios, generated in your browser.</span>
+    <a class="right" href="https://github.com/cablepull/tempora" rel="noopener noreferrer">Source on GitHub</a>
+  </header>
+  <div id="app"></div>
+  <script type="module">
+    // The library and the example scenarios load from the tempora repository through jsDelivr,
+    // pinned to one commit so this page cannot change underneath itself.
+    const BASE = 'https://cdn.jsdelivr.net/gh/cablepull/tempora@e87b4975014d5d2361740a458a6fda2e3865af53/';
+    const $ = (id) => document.getElementById(id);
+    const fail = (e) => { $('app').innerHTML = '<div id="err"></div>'; $('err').textContent = 'Could not start: ' + (e && e.message || e); };
+    try {
+      const [{ Timeline, mountViewer }, { scenarios }] = await Promise.all([import(BASE + 'src/index.js'), import(BASE + 'examples/scenarios/index.js')]);
+      const order = ['gaps', 'intrusion', 'supplychain', 'runway'];
+      for (const id of order) { const s = scenarios.find((x) => x.id === id); if (s) $('scenario').add(new Option(s.name, s.id)); }
+      const fromHash = () => { const h = location.hash.slice(1); return order.includes(h) ? h : 'gaps'; };
+      // The WASM engine is optional: if it cannot load, the JavaScript engine gives identical results.
+      const wasm = fetch(BASE + 'dist/tempora.wasm').then((r) => (r.ok ? r.arrayBuffer() : null)).catch(() => null);
+      let viewer = null;
+      const load = async () => {
+        try {
+          const sc = scenarios.find((s) => s.id === $('scenario').value);
+          const t0 = performance.now(), ds = sc.build(undefined, Number($('scale').value)), t1 = performance.now();
+          const tl = await Timeline.create(ds, { engine: 'auto', wasm: await wasm });
+          if (viewer) viewer.destroy();
+          viewer = mountViewer($('app'), tl, { mode: '2d' });
+          $('note').textContent = `Fictional scenario · ${ds.events.length.toLocaleString()} events generated in ${Math.round(t1 - t0)} ms, indexed in ${Math.round(performance.now() - t1)} ms · arrow keys step through the walkthrough`;
+        } catch (e) { fail(e); }
+      };
+      $('scenario').value = fromHash();
+      $('scenario').onchange = () => { location.hash = $('scenario').value; load(); };
+      $('scale').onchange = load;
+      window.addEventListener('hashchange', () => { if ($('scenario').value !== fromHash()) { $('scenario').value = fromHash(); load(); } });
+      await load();
+      window.temporaReady = true;
+    } catch (e) { fail(e); }
+  </script>
+  <script data-goatcounter="https://cablepull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
