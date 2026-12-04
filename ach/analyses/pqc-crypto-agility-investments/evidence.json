@@ -1,0 +1,867 @@
+{
+  "hypothesisIds": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7"
+  ],
+  "evidenceFamilies": {
+    "demand": "Common migration demand (non-diagnostic between issuers)",
+    "capability": "Product fit and deployment capability",
+    "commercial": "Paid orders, contracts or explicitly labeled pipeline",
+    "financial": "Existing financial performance and alternative growth drivers",
+    "execution": "Conversion and certification risks",
+    "capital": "Financing and dilution",
+    "substitution": "Bundling, software and competitive substitutes",
+    "valuation": "Illustrative relative equity hurdle; not fair value"
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "observation": "NIST finalized its transition guidance on October 27, 2026.",
+      "sourceIds": [
+        "nist"
+      ],
+      "sourceType": "government",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "NIST",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "low",
+      "families": [
+        "demand"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Common prerequisite, not evidence distinguishing a stock; federal timelines do not automatically bind private enterprises."
+    },
+    {
+      "id": "E2",
+      "observation": "NSA urged immediate PQC transition for national security systems on December 2, 2026.",
+      "sourceIds": [
+        "nsa"
+      ],
+      "sourceType": "government",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "NSA",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "low",
+      "families": [
+        "demand"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Relevant urgency but not direct enterprise procurement or allocation to these issuers."
+    },
+    {
+      "id": "E3",
+      "observation": "GAO cites a $7.1B cost estimate for priority federal systems over 2025–2035.",
+      "sourceIds": [
+        "gao"
+      ],
+      "sourceType": "government",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "GAO",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "low",
+      "families": [
+        "demand"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Total migration cost includes internal work; not vendor addressable sales."
+    },
+    {
+      "id": "E4",
+      "observation": "Cloudflare says its PQC upgrades will be free and accelerates its full transition to 2027.",
+      "sourceIds": [
+        "net"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "Cloudflare",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "substitution"
+      ],
+      "scores": {
+        "H1": -1,
+        "H2": -1,
+        "H3": 0,
+        "H4": -1,
+        "H5": 0,
+        "H6": -1,
+        "H7": 2
+      },
+      "notes": "Direct evidence of a bundled alternative for some traffic; not a substitute for all inventory or on-premise needs."
+    },
+    {
+      "id": "E5",
+      "observation": "SSH markets inventory, hybrid secure transfer/mainframe communications and NQX encryption.",
+      "sourceIds": [
+        "ssh_product"
+      ],
+      "sourceType": "issuer-product",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "SSH Communications",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "capability"
+      ],
+      "scores": {
+        "H1": 1,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Product fit, not measured incremental revenue. Issuer marketing."
+    },
+    {
+      "id": "E6",
+      "observation": "SSH announced an approximately €160k NQX subscription/services order for European defense in 2025.",
+      "sourceIds": [
+        "ssh_order"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 2,
+      "provenance": "SSH Communications",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "commercial"
+      ],
+      "scores": {
+        "H1": 2,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": -1
+      },
+      "notes": "Direct PQC-related order; not annual recurring revenue or a 2026 order. One deal is insufficient for scale."
+    },
+    {
+      "id": "E7",
+      "observation": "SSH Q3 2026 sales €5.7M versus €5.5M and subscription ARR up 23.6%.",
+      "sourceIds": [
+        "ssh_q3"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "SSH Communications",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": 1,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Existing distribution and recurrence; ARR is group-wide, not attributed to PQC."
+    },
+    {
+      "id": "E8",
+      "observation": "SSH issued an EBITDA guidance reduction in 2026; Q3 EBITDA €0.3M vs €0.8M.",
+      "sourceIds": [
+        "ssh_warning",
+        "ssh_q3"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "Nasdaq Helsinki / SSH; SSH Communications",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": -2,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 1
+      },
+      "notes": "Operating leverage not established. Same quarter release partly overlaps E7; use group SSH financial in sensitivity."
+    },
+    {
+      "id": "E9",
+      "observation": "A10 introduced hybrid PQC via ACOS 7.0.3 in May 2026.",
+      "sourceIds": [
+        "aten_product"
+      ],
+      "sourceType": "issuer-product",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "A10 Networks",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "capability"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 1,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Deployment capability established, but not paid adoption."
+    },
+    {
+      "id": "E10",
+      "observation": "A10 explicitly says customers can deploy this without waiting for new hardware.",
+      "sourceIds": [
+        "aten_product"
+      ],
+      "sourceType": "issuer-product",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "A10 Networks",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "substitution"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": -2,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 1
+      },
+      "notes": "Weakens forced appliance refresh claim; separate licenses or support could still monetize. Same source as E9."
+    },
+    {
+      "id": "E11",
+      "observation": "A10 Q3 2026 revenue $91.5M, +22.6%; GAAP net margin 18.7%. Management cites AI/network traffic demand.",
+      "sourceIds": [
+        "aten_q3"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "A10 Networks",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 1,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Execution capacity, not proof of PQC revenue; alternative driver already present."
+    },
+    {
+      "id": "E12",
+      "observation": "SEALSQ preliminary 9M sales $16.3M, up 65%, with ~$463M cash including restricted cash at September 30.",
+      "sourceIds": [
+        "laes_9m"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 2,
+      "provenance": "SEALSQ",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 1,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Financing cushion but group sales, not PQC-specific; restricted cash not free capital."
+    },
+    {
+      "id": "E13",
+      "observation": "SEALSQ claims >$100M PQC opportunity pipeline through 2029.",
+      "sourceIds": [
+        "laes_9m"
+      ],
+      "sourceType": "issuer",
+      "reliability": "B",
+      "credibility": 4,
+      "provenance": "SEALSQ",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "commercial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 1,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Management estimate of potential opportunities, not backlog, signed contracts, annual revenue or recognized sales; correlated with E12."
+    },
+    {
+      "id": "E14",
+      "observation": "SEALSQ roadmap projects certification and commercialization milestones rather than completed volume deployment.",
+      "sourceIds": [
+        "laes_letter"
+      ],
+      "sourceType": "issuer",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "SEALSQ",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "execution"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": -1,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 1
+      },
+      "notes": "Certification and OEM qualification may delay shipments; no inference of failure from absence of data."
+    },
+    {
+      "id": "E15",
+      "observation": "SEALSQ announced a nonbinding QuintessenceLabs acquisition LOI with consideration expected in cash and shares.",
+      "sourceIds": [
+        "laes_loi"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "SEALSQ",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "capital"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": -1,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Capital deployment and dilution risk; deal not closed at cutoff."
+    },
+    {
+      "id": "E16",
+      "observation": "F5 describes BIG-IP as a crypto-agile proxy that avoids immediate backend changes.",
+      "sourceIds": [
+        "f5_product"
+      ],
+      "sourceType": "issuer-product",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "F5",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "capability"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 1,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Installed footprint can accelerate deployment; revenue mechanism remains unverified."
+    },
+    {
+      "id": "E17",
+      "observation": "F5 technical docs tie fleet PQC readiness to software version and SSL configuration.",
+      "sourceIds": [
+        "f5_config"
+      ],
+      "sourceType": "issuer-product",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "F5",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "substitution"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": -2,
+        "H5": 0,
+        "H6": 0,
+        "H7": 1
+      },
+      "notes": "Contradicts inevitability of physical replacement; no proof all upgrades are free."
+    },
+    {
+      "id": "E18",
+      "observation": "F5 FY2026 results reported 23% Q4 product revenue growth and 13% total Q4 growth.",
+      "sourceIds": [
+        "f5_q4"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "F5",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 1,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Commercial execution exists; group-wide growth cannot be attributed to PQC."
+    },
+    {
+      "id": "E19",
+      "observation": "Rambus offers ML-KEM and ML-DSA in its Quantum Safe Core Library.",
+      "sourceIds": [
+        "rmbs_product"
+      ],
+      "sourceType": "issuer-product",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Rambus",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "capability"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 1,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Product readiness, not OEM commitments or royalty receipts."
+    },
+    {
+      "id": "E20",
+      "observation": "Rambus Q3 2026 record revenue and expanded AI-related memory and root-of-trust IP offerings.",
+      "sourceIds": [
+        "rmbs_q3"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 1,
+      "provenance": "Rambus",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 1,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Execution capacity but memory/AI demand is an alternative cause; PQC royalty share unknown."
+    },
+    {
+      "id": "E21",
+      "observation": "Arqit disclosed three Encryption Intelligence contracts in H2 FY2026 with revenue starting late H2 or Q1 FY2027.",
+      "sourceIds": [
+        "arqq_6k"
+      ],
+      "sourceType": "issuer-filing",
+      "reliability": "A",
+      "credibility": 2,
+      "provenance": "Arqit / SEC filing",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "moderate",
+      "diagnosticity": "moderate",
+      "families": [
+        "commercial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 2,
+        "H7": -1
+      },
+      "notes": "Actual contracts for inventory rather than a pipeline; dollar amounts not given."
+    },
+    {
+      "id": "E22",
+      "observation": "Arqit preliminary FY2026 revenue $0.975–1M; H2 $0.355–0.380M versus $0.463M prior H2; material contract stopped recognizing revenue.",
+      "sourceIds": [
+        "arqq_6k"
+      ],
+      "sourceType": "issuer-filing",
+      "reliability": "A",
+      "credibility": 2,
+      "provenance": "Arqit / SEC filing",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "financial"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": -2,
+        "H7": 1
+      },
+      "notes": "Material scaling and concentration counterevidence; unaudited figures, same filing as E21."
+    },
+    {
+      "id": "E23",
+      "observation": "Arqit reported approximately $51M cash at September 30, 2026.",
+      "sourceIds": [
+        "arqq_6k"
+      ],
+      "sourceType": "issuer-filing",
+      "reliability": "A",
+      "credibility": 2,
+      "provenance": "Arqit / SEC filing",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "capital"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 1,
+        "H7": 0
+      },
+      "notes": "Liquidity cushion, not runway estimate; correlated with E21–22."
+    },
+    {
+      "id": "E24",
+      "observation": "Arqit FY2025 forecast approximately $1.2M FY2026 revenue from previously executed contracts; preliminary actual total FY2026 revenue was below $1M.",
+      "sourceIds": [
+        "arqq_25",
+        "arqq_6k"
+      ],
+      "sourceType": "issuer",
+      "reliability": "A",
+      "credibility": 2,
+      "provenance": "Arqit; Arqit / SEC filing",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "execution"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": -2,
+        "H7": 1
+      },
+      "notes": "Demonstrated forecast/conversion shortfall; correlated with E22, downweight in sensitivity."
+    },
+    {
+      "id": "E25",
+      "observation": "At €144.72M equity cap, SSH needs €2.89M annual incremental revenue for 10% equity uplift at illustrative 5x sales.",
+      "sourceIds": [
+        "ssh_cap"
+      ],
+      "sourceType": "market-data",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Stock Analysis",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "valuation"
+      ],
+      "scores": {
+        "H1": 1,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Calculated 0.10 × cap / 5; equivalent to ~18 orders of €160k if annual and fully incremental, which is NOT established."
+    },
+    {
+      "id": "E26",
+      "observation": "At $2.47B equity cap, A10 needs $49.4M annual incremental revenue at the same hurdle.",
+      "sourceIds": [
+        "aten_cap"
+      ],
+      "sourceType": "market-data",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Stock Analysis",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "valuation"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": -1,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "About 13.5% of Q3 annualized sales; requires evidence of paid demand beyond normal growth."
+    },
+    {
+      "id": "E27",
+      "observation": "At $815.18M equity cap, SEALSQ needs $16.30M annual incremental revenue at the same hurdle.",
+      "sourceIds": [
+        "laes_cap",
+        "laes_9m"
+      ],
+      "sourceType": "market-data",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Stock Analysis; SEALSQ",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "valuation"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": -1,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Comparable to total preliminary 9M sales; >$100M multi-year pipeline is not annual sales."
+    },
+    {
+      "id": "E28",
+      "observation": "At ~$22.31B equity cap, F5 needs ~$446.2M annual incremental revenue at the same hurdle.",
+      "sourceIds": [
+        "f5_cap"
+      ],
+      "sourceType": "market-data",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Stock Analysis",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "valuation"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": -2,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Large absolute hurdle; approximate same-day snapshot, not a verified standardized close."
+    },
+    {
+      "id": "E29",
+      "observation": "At $9B equity cap, Rambus needs $180M annual incremental revenue at the same hurdle.",
+      "sourceIds": [
+        "rmbs_cap"
+      ],
+      "sourceType": "market-data",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Stock Analysis",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "valuation"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": -2,
+        "H6": 0,
+        "H7": 0
+      },
+      "notes": "Requires substantial license/royalty conversion; current PQC revenue unknown."
+    },
+    {
+      "id": "E30",
+      "observation": "At $453.33M equity cap, Arqit needs $9.07M annual incremental revenue at the same hurdle.",
+      "sourceIds": [
+        "arqq_cap",
+        "arqq_6k"
+      ],
+      "sourceType": "market-data",
+      "reliability": "B",
+      "credibility": 2,
+      "provenance": "Stock Analysis; Arqit / SEC filing",
+      "timeliness": "recent",
+      "corroboration": "direct",
+      "manipulationRisk": "low",
+      "diagnosticity": "moderate",
+      "families": [
+        "valuation"
+      ],
+      "scores": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": -2,
+        "H7": 0
+      },
+      "notes": "Over 9x preliminary full-year total sales; a strong relative valuation hurdle, not proof impossible."
+    }
+  ]
+}
