@@ -1,0 +1,220 @@
+{
+  "sources": {
+    "nist": {
+      "title": "NIST IR 8547 final",
+      "publisher": "NIST",
+      "date": "2026-10-27",
+      "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+      "type": "government",
+      "reliability": "A"
+    },
+    "nsa": {
+      "title": "Immediate transition advisory for national security systems",
+      "publisher": "NSA",
+      "date": "2026-12-02",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "type": "government",
+      "reliability": "A"
+    },
+    "gao": {
+      "title": "Federal priority migration cost estimate",
+      "publisher": "GAO",
+      "date": "2025",
+      "url": "https://files.gao.gov/reports/GAO-25-108590/index.html",
+      "type": "government",
+      "reliability": "A"
+    },
+    "net": {
+      "title": "Cloudflare 2027 transition announcement",
+      "publisher": "Cloudflare",
+      "date": "2026-12-03",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "ssh_product": {
+      "title": "PQC migration portfolio",
+      "publisher": "SSH Communications",
+      "date": "2026-11",
+      "url": "https://www.ssh.com/solutions/quantum-safe-cryptography-qsc-security-solutions",
+      "type": "issuer-product",
+      "reliability": "B"
+    },
+    "ssh_order": {
+      "title": "European defense NQX order",
+      "publisher": "SSH Communications",
+      "date": "2025",
+      "url": "https://www.ssh.com/blog/ssh-communications-security-ssh-announces-a-new-order-for-the-nqx-quantum-safe-encryption-solution-from-a-european-defence-organization",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "ssh_q3": {
+      "title": "Q3 2026 stock exchange releases",
+      "publisher": "SSH Communications",
+      "date": "2026-10-28",
+      "url": "https://www.ssh.com/investors/exchange-releases",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "ssh_warning": {
+      "title": "2026 EBITDA guidance revision",
+      "publisher": "Nasdaq Helsinki / SSH",
+      "date": "2026",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b73ac9d978d4144281fd7cd957935f23d&lang=en&src=listed",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "aten_product": {
+      "title": "ACOS hybrid PQC support",
+      "publisher": "A10 Networks",
+      "date": "2026-05-07",
+      "url": "https://www.a10networks.com/blog/post-quantum-cryptography-comes-to-a10-ssl-tls-data-plane/",
+      "type": "issuer-product",
+      "reliability": "B"
+    },
+    "aten_q3": {
+      "title": "Q3 2026 results",
+      "publisher": "A10 Networks",
+      "date": "2026-11-05",
+      "url": "https://investors.a10networks.com/news-events/news/news-details/2026/A10-Networks-Reports-Financial-Results-for-the-Third-Quarter-of-2026/default.aspx",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "laes_h1": {
+      "title": "H1 2026 results",
+      "publisher": "SEALSQ",
+      "date": "2026-09",
+      "url": "https://www.sealsq.com/investors/news-releases/sealsq-reports-h1-2026-financial-and-operational-results-revenue-increases-131-to-11.2-million-fy2026-guidance-reaffirmed",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "laes_9m": {
+      "title": "Preliminary 9M 2026 results",
+      "publisher": "SEALSQ",
+      "date": "2026-10",
+      "url": "https://www.sealsq.com/investors/news-releases/sealsq-corp-announces-9m-2026-preliminary-revenue-of-16.3-million-up-65-year-on-year",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "laes_letter": {
+      "title": "Certification and commercialization roadmap",
+      "publisher": "SEALSQ",
+      "date": "2026",
+      "url": "https://www.sealsq.com/investors/news-releases/sealsq-issues-ceo-letter-to-shareholders-1",
+      "type": "issuer",
+      "reliability": "B"
+    },
+    "laes_loi": {
+      "title": "Nonbinding QuintessenceLabs acquisition LOI",
+      "publisher": "SEALSQ",
+      "date": "2026-11-18",
+      "url": "https://www.sealsq.com/investors/news-releases/sealsq-signs-a-loi-to-acquire-quintessencelabs-with-the-objective-of-creating-a-world-leader-in-the-vertical-quantum-security-stack?hs_amp=true",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "f5_q4": {
+      "title": "FY2026 earnings",
+      "publisher": "F5",
+      "date": "2026-10-27",
+      "url": "https://investors.f5.com/news/news-details/2026/F5-Reports-Fourth-Quarter-Results-with-23-Product-Revenue-Growth/default.aspx",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "f5_product": {
+      "title": "PQC BIG-IP LTM proxy",
+      "publisher": "F5",
+      "date": "2026-12-03",
+      "url": "https://www.f5.com/resources/solution-guides/achieve-quantum-resistance-with-pqc-in-big-ip-ltm",
+      "type": "issuer-product",
+      "reliability": "B"
+    },
+    "f5_config": {
+      "title": "PQC readiness documentation",
+      "publisher": "F5",
+      "date": "2026-12-03",
+      "url": "https://clouddocs.f5.com/products/insight/latest/fleet_management/post_quantum_readiness/pqc_readiness.html",
+      "type": "issuer-product",
+      "reliability": "A"
+    },
+    "rmbs_q3": {
+      "title": "Q3 2026 earnings",
+      "publisher": "Rambus",
+      "date": "2026-10",
+      "url": "https://www.rambus.com/third-quarter-2026-financial-results/",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "rmbs_product": {
+      "title": "Quantum Safe Core Library",
+      "publisher": "Rambus",
+      "date": "2026-12-03",
+      "url": "https://www.rambus.com/security/software-protocols/quantum-safe-core-library/",
+      "type": "issuer-product",
+      "reliability": "B"
+    },
+    "arqq_6k": {
+      "title": "FY2026 preliminary results, exhibit 99.1",
+      "publisher": "Arqit / SEC filing",
+      "date": "2026-10-08",
+      "url": "https://ir.arqit.uk/sec-filings/all-sec-filings/content/0001104659-26-114690/tm2627283d1_ex99-1.htm",
+      "type": "issuer-filing",
+      "reliability": "A"
+    },
+    "arqq_25": {
+      "title": "FY2025 results",
+      "publisher": "Arqit",
+      "date": "2025-12",
+      "url": "https://ir.arqit.uk/news-events/press-releases/detail/119/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2025",
+      "type": "issuer",
+      "reliability": "A"
+    },
+    "ssh_cap": {
+      "title": "SSH1V market capitalization",
+      "publisher": "Stock Analysis",
+      "date": "2026-12-03",
+      "url": "https://stockanalysis.com/quote/hel/SSH1V/market-cap/",
+      "type": "market-data",
+      "reliability": "B"
+    },
+    "aten_cap": {
+      "title": "ATEN market capitalization",
+      "publisher": "Stock Analysis",
+      "date": "2026-12-03",
+      "url": "https://stockanalysis.com/stocks/aten/market-cap/",
+      "type": "market-data",
+      "reliability": "B"
+    },
+    "laes_cap": {
+      "title": "LAES market capitalization",
+      "publisher": "Stock Analysis",
+      "date": "2026-12-03",
+      "url": "https://stockanalysis.com/stocks/laes/market-cap/",
+      "type": "market-data",
+      "reliability": "B"
+    },
+    "f5_cap": {
+      "title": "FFIV market capitalization snapshot",
+      "publisher": "Stock Analysis",
+      "date": "2026-12-03",
+      "url": "https://stockanalysis.com/stocks/ffiv/",
+      "type": "market-data",
+      "reliability": "B"
+    },
+    "rmbs_cap": {
+      "title": "RMBS market capitalization",
+      "publisher": "Stock Analysis",
+      "date": "2026-12-03",
+      "url": "https://stockanalysis.com/stocks/rmbs/market-cap/",
+      "type": "market-data",
+      "reliability": "B"
+    },
+    "arqq_cap": {
+      "title": "ARQQ market capitalization",
+      "publisher": "Stock Analysis",
+      "date": "2026-12-03",
+      "url": "https://stockanalysis.com/stocks/arqq/",
+      "type": "market-data",
+      "reliability": "B"
+    }
+  }
+}
