@@ -5,7 +5,9 @@
   "description": "Analysis of Competing Hypotheses workbench. Each analysis lives in its own directory under analyses/<id>/.",
   "discovery": {
     "convention": "Each entry below points to a directory containing metadata.json, hypotheses.json, evidence.json, sources.json, and optional i18n/<lang>.json files.",
-    "supportedLanguages": ["en"]
+    "supportedLanguages": [
+      "en"
+    ]
   },
   "analyses": [
     {
@@ -18,7 +20,13 @@
       "evidenceCount": 70,
       "hypothesisCount": 7,
       "status": "active",
-      "tags": ["ai-security", "threat-intel", "supply-chain", "mcp", "nation-state"]
+      "tags": [
+        "ai-security",
+        "threat-intel",
+        "supply-chain",
+        "mcp",
+        "nation-state"
+      ]
     },
     {
       "id": "future-of-truth-rosenbaum",
@@ -30,7 +38,28 @@
       "evidenceCount": 13,
       "hypothesisCount": 6,
       "status": "active",
-      "tags": ["media", "ai-attribution", "narrative-analysis"]
+      "tags": [
+        "media",
+        "ai-attribution",
+        "narrative-analysis"
+      ]
+    },
+    {
+      "id": "pqc-crypto-agility-investments",
+      "path": "pqc-crypto-agility-investments",
+      "title": "PQC and Crypto Agility — Public Equity Beneficiaries",
+      "subtitle": "Testing six investment cases and the bundled / other-winner alternative",
+      "date": "2026-12-03",
+      "analyst": "Cablepull",
+      "evidenceCount": 30,
+      "hypothesisCount": 7,
+      "status": "active",
+      "tags": [
+        "pqc",
+        "crypto-agility",
+        "investing",
+        "enterprise-security"
+      ]
     }
   ]
 }
