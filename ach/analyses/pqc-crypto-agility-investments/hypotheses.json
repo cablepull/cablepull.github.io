@@ -1,0 +1,143 @@
+{
+  "scoreScale": {
+    "0": {
+      "symbol": "·",
+      "label": "Neutral / not diagnostic or unknown",
+      "color": "#6b7280"
+    },
+    "1": {
+      "symbol": "+",
+      "label": "Consistent",
+      "color": "#86efac"
+    },
+    "2": {
+      "symbol": "++",
+      "label": "Strongly consistent",
+      "color": "#22c55e"
+    },
+    "-2": {
+      "symbol": "−−",
+      "label": "Strongly inconsistent",
+      "color": "#dc2626"
+    },
+    "-1": {
+      "symbol": "−",
+      "label": "Inconsistent",
+      "color": "#f87171"
+    }
+  },
+  "confidenceScale": {
+    "low": {
+      "weight": 0.25,
+      "label": "Low"
+    },
+    "moderate": {
+      "weight": 0.5,
+      "label": "Moderate"
+    },
+    "moderate-to-high": {
+      "weight": 0.65,
+      "label": "Moderate-to-High"
+    },
+    "high": {
+      "weight": 0.8,
+      "label": "High"
+    },
+    "very-high": {
+      "weight": 0.95,
+      "label": "Very High"
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "shortLabel": "SSH1V",
+      "label": "SSH Communications captures the largest material relative PQC equity uplift",
+      "description": "Recurring migration tools and secure network contracts scale from an established niche base.",
+      "assessment": "Direct named order and existing recurring business; profitability and scale remain unproven.",
+      "confidence": "moderate",
+      "counterevidence": [
+        "No material PQC bookings or ARR expansion by FY2028.",
+        "EBITDA deterioration or financing outweighs new contribution.",
+        "Incumbent or open-source SSH tooling displaces paid migration."
+      ]
+    },
+    {
+      "id": "H2",
+      "shortLabel": "ATEN",
+      "label": "A10 Networks captures the largest material relative PQC equity uplift",
+      "description": "Installed ADC and TLS footprint converts migration into incremental paid upgrades, licenses or refreshes.",
+      "assessment": "Profitable business and working hybrid TLS; software-only upgrade is material counterevidence.",
+      "confidence": "moderate",
+      "counterevidence": [
+        "PQC is included in maintenance with no incremental revenue.",
+        "2027–28 refresh or license growth tracks ordinary AI/network demand rather than PQC.",
+        "F5 or cloud edge wins migrations."
+      ]
+    },
+    {
+      "id": "H3",
+      "shortLabel": "LAES",
+      "label": "SEALSQ captures the largest material relative PQC equity uplift",
+      "description": "Certified secure elements and TPM design wins convert to volume shipments and profitable sales.",
+      "assessment": "Large reported liquidity and pipeline, but neither pipeline nor certification targets are revenue.",
+      "confidence": "low",
+      "counterevidence": [
+        "Certification slips or unit shipments remain immaterial.",
+        "Pipeline fails to convert to recognized PQC revenue by FY2028.",
+        "Share issuance, acquisitions or cash burn offset per-share gains."
+      ]
+    },
+    {
+      "id": "H4",
+      "shortLabel": "FFIV",
+      "label": "F5 captures the largest material relative PQC equity uplift",
+      "description": "Large enterprise application-delivery footprint monetizes proxy and appliance migration.",
+      "assessment": "Strong existing business and readiness tools; software availability and high revenue hurdle weaken relative upside.",
+      "confidence": "low",
+      "counterevidence": [
+        "Existing software entitlements provide PQC without paid upgrades.",
+        "No PQC-specific sales or incremental appliance refresh evidence.",
+        "Incremental margins or demand fail to support hundreds of millions in new annual sales."
+      ]
+    },
+    {
+      "id": "H5",
+      "shortLabel": "RMBS",
+      "label": "Rambus captures the largest material relative PQC equity uplift",
+      "description": "OEMs license security IP and accelerators for PQC-capable chip designs.",
+      "assessment": "Real PQC IP; security royalty scale and design-win timelines remain unknown.",
+      "confidence": "low",
+      "counterevidence": [
+        "No material named PQC design wins or recurring security royalties by FY2028.",
+        "General memory growth explains share gains rather than security IP.",
+        "OEMs implement competing or open-source cores."
+      ]
+    },
+    {
+      "id": "H6",
+      "shortLabel": "ARQQ",
+      "label": "Arqit captures the largest material relative PQC equity uplift",
+      "description": "Cryptographic inventory and network security contracts scale rapidly into recurring revenue.",
+      "assessment": "Three relevant signed contracts; revenue baseline and conversion history are major contradictions.",
+      "confidence": "low",
+      "counterevidence": [
+        "Inventory contracts fail to generate recurring revenue.",
+        "Revenue and gross profit growth remain far below valuation hurdle.",
+        "Further dilution or inability to fund operations absorbs per-share upside."
+      ]
+    },
+    {
+      "id": "H7",
+      "shortLabel": "Null / other",
+      "label": "No candidate demonstrates a material superior PQC-driven equity uplift",
+      "description": "Migration is bundled, delayed, absorbed by private competitors or other incumbents, or value is already priced in; mixed outcomes possible.",
+      "assessment": "Credible counter-case; does not assert that PQC adoption fails.",
+      "confidence": "moderate",
+      "counterevidence": [
+        "Auditable incremental PQC earnings and material per-share value creation distinguish one candidate.",
+        "Paid orders convert at scale without offsetting dilution or cannibalization."
+      ]
+    }
+  ]
+}
