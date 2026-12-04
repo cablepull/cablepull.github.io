@@ -1,0 +1,27 @@
+{
+  "id": "pqc-crypto-agility-investments",
+  "title": "PQC and Crypto Agility — Public Equity Beneficiaries",
+  "subtitle": "Testing six investment cases and the bundled / other-winner alternative",
+  "version": "1.0",
+  "date": "2026-12-03",
+  "analyst": "Cablepull",
+  "languages": [
+    "en"
+  ],
+  "defaultLanguage": "en",
+  "analyticQuestion": "Which of six shortlisted public companies is most likely to realize the largest material incremental percentage equity value from enterprise post-quantum migration through FY2029, versus a no-material-winner or other-winner outcome? Material means at least 10% of the Dec 3 2026 reference market cap, attributable to net new PQC activity rather than ordinary growth or sentiment.",
+  "keyJudgment": {
+    "summary": "No clear investment winner is established. SSH has an actual PQC-related order and a relatively small hurdle; A10 has proven profitability but expressly supports software-only migration. SEALSQ and Arqit require substantial conversion from early commercialization. The no-material-winner/other alternative remains credible because migration can be bundled and the financial attribution is missing. Confidence moderate in the migration demand; low in any equity winner.",
+    "confidence": "moderate",
+    "details": "Scores are qualitative compatibility, not probabilities or expected returns. Common demand rows are neutral. Unknown and not diagnostic both map to zero in the current renderer; notes distinguish them. Do not rank by net score alone: examine contradiction burden, diagnostic coverage, and dependence. Five-times incremental annual sales is a sensitivity assumption, not a valuation model."
+  },
+  "subDomains": [],
+  "inflectionPoints": {},
+  "remainingGaps": [
+    "Issuer-level paid PQC bookings, backlog, realized recurring revenue, gross margins and incremental free cash flow; absence is unknown, not negative evidence.",
+    "Independent customer procurement and competitor win/loss data, including private suppliers and HSM vendors.",
+    "Market-cap snapshots have mixed intraday/close timing; use verified same-session prices and fully diluted share counts before trading.",
+    "Dependence: SSH E7/E8; A10 E9/E10; SEALSQ E12/E13/E27; Arqit E21–E24/E30. Remove overlapping rows using what-if controls; independence is not automatic.",
+    "No forward share-price forecasts, no position sizing, no claim of separately disclosed PQC revenue for the six candidates."
+  ]
+}
