@@ -214,6 +214,26 @@
         0 26px 60px -20px rgba(26, 75, 110, 0.14);
     }
 
+    .preview-card--creed:hover,
+    .preview-card--creed:focus-within {
+      border-color: rgba(155, 176, 106, 0.5);
+      box-shadow:
+        0 0 0 1px rgba(155, 176, 106, 0.14),
+        0 26px 60px -20px rgba(155, 176, 106, 0.2);
+    }
+
+    .preview-card__viewport--text {
+      background: #0d110e;
+      padding: 2.25rem 1.5rem;
+      line-height: 1.6;
+      font-family: ui-monospace, "Cascadia Code", Menlo, monospace;
+      font-size: 0.85rem;
+      color: #d7e0d2;
+    }
+
+    .preview-card__viewport--text p { margin: 0; }
+    .preview-card__viewport--text .prompt { color: #9bb06a; margin-bottom: 0.6rem; }
+
     .preview-card__meta {
       position: relative;
       z-index: 1;
@@ -385,6 +405,24 @@
         <div class="preview-card__meta">
           <h2 id="choose-to-fight-preview-title" class="preview-card__title">What We Choose to Fight</h2>
           <p class="preview-card__blurb">The two arrows, Douglass and Covey, Hillesum at Westerbork, Gbowee blocking the door in Accra—on aiming aggression at the cycle instead of each other.</p>
+        </div>
+      </article>
+      <article class="preview-card preview-card--creed" aria-labelledby="harness-creed-preview-title">
+        <a
+          class="preview-card__stretch"
+          href="harness-creed.html"
+          aria-label="Open Harness Creed — articles/harness-creed.html"
+        ></a>
+        <div class="preview-card__chrome" aria-hidden="true">
+          <div class="preview-card__dots"><span></span><span></span><span></span></div>
+          <span class="preview-card__url">…/articles/harness-creed.html</span>
+        </div>
+        <div class="preview-card__viewport preview-card__viewport--text" aria-hidden="true">
+          <p class="prompt">$ cat creed.txt</p>
+          <p>This is my local harness. There are many like it, but this one is mine.</p>
+        </div>
+        <div class="preview-card__meta">
+          <h2 id="harness-creed-preview-title" class="preview-card__title">Harness Creed</h2>
         </div>
       </article>
     </div>
